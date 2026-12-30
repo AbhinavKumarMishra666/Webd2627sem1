@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive E-commerce Navbar</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: lightblue;
+        }
+        nav {
+            background-color: blue;
+            color: white;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .links a {
+            color: white;
+            text-decoration: none;
+            padding: 10px;
+        }
+        .menu {
+            display: none;
+        }
+        input {
+            display: none;
+        }
+        table {
+            margin: 30px auto;
+            border-collapse: collapse;
+            background-color: white;
+        }
+        td {
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-wrap: wrap;
+            }
+            .menu {
+                display: block;
+                cursor: pointer;
+            }
+            .links {
+                display: none;
+                width: 100%;
+            }
+            input:checked ~ .links {
+                display: flex;
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <h2>MyShop</h2>
+
+    <label for="check" class="menu">☰</label>
+    <input type="checkbox" id="check">
+
+    <div class="links">
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">Cart</a>
+        <a href="#">Login</a>
+    </div>
+</nav>
+
+<h2 align="center">Welcome to MyShop</h2>
+
+<table>
+    <tr><td>Name</td><td>Abhinav Kumar</td></tr>
+    <tr><td>Admission No.</td><td>2026B01010968</td></tr>
+    <tr><td>Class</td><td>CSE-1</td></tr>
+</table>
+
+</body>
+</html>
